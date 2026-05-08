@@ -118,6 +118,9 @@ getEntityInfo(entity_type, entity_id)
 
 ## Структура модуля
 
+## Структура модуля
+
+```plaintext
 my_first_module/
 ├── src/
 │   ├── Controller/
@@ -128,3 +131,4 @@ my_first_module/
 ├── my_first_module.services.yml
 ├── my_first_module.info.yml
 └── README.md
+```
